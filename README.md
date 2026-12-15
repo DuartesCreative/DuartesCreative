@@ -1,7 +1,7 @@
 <h1 align="center">Olá, eu sou o Arthur Duarte 👋</h1>
 
 <p align="center">
-  <b>Desenvolvedor Full Stack</b> · Goiânia, GO · Análise e Desenvolvimento de Sistemas no SENAI
+  <b>Desenvolvedor Full Stack</b> · <b>Pentester</b> · Goiânia, GO · Análise e Desenvolvimento de Sistemas no SENAI
 </p>
 
 <p align="center">
@@ -15,6 +15,7 @@
 
 - 🎓 Curso **Análise e Desenvolvimento de Sistemas** no SENAI
 - ⚙️ Estudo desenvolvimento **back-end** desde os 13 anos e hoje atuo no **full stack**
+- 🛡️ Faço **pentest** (segurança ofensiva) na **SOLYD**
 - 🚀 Construo produtos completos: landing pages, APIs, painéis administrativos e sistemas de gestão
 - 📚 Este perfil reúne meus estudos e projetos
 
