@@ -27,6 +27,16 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,python,fastapi,php,mysql,git,github,vercel" alt="Stack" />
 </p>
 
+### 🛡️ Segurança ofensiva
+
+<p>
+  <img alt="Kali Linux" src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white">
+  <img alt="Burp Suite" src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white">
+  <img alt="Nmap" src="https://img.shields.io/badge/Nmap-0E83CD?style=for-the-badge&logoColor=white">
+  <img alt="Metasploit" src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white">
+  <img alt="iOS" src="https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white">
+</p>
+
 ---
 
 ### 🚀 Projetos em destaque
