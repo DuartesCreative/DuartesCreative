@@ -36,12 +36,3 @@
 | **[Rise Wise](https://github.com/DuartesCreative/Metalurgica)** | Sistema de gestão para metalúrgica, com painel admin e controle da mesa de corte | HTML · CSS · JavaScript | [🌐 Demo](https://metalurgica-one.vercel.app) |
 | **[GSDA v3](https://github.com/DuartesCreative/GSDA-v3)** | Sistema de cadastro e consulta de veículos com login, CRUD e dashboard | PHP · MySQL · Tailwind | — |
 | **[SCRUM](https://github.com/DuartesCreative/SCUM)** | Página interativa explicando o framework Scrum | HTML · CSS · JavaScript | [🌐 Demo](https://scum-ochre.vercel.app) |
-
----
-
-### 📊 Estatísticas
-
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DuartesCreative&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DuartesCreative&theme=tokyonight&layout=compact&langs_count=8&locale=pt-br&hide_border=true" alt="Linguagens mais usadas" />
-</p>
