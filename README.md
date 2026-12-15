@@ -1,81 +1,47 @@
-# 👩🏻‍💻 Duartes Creative
+<h1 align="center">Olá, eu sou o Arthur Duarte 👋</h1>
 
-**`Desenvolvedor FullStack`**
+<p align="center">
+  <b>Desenvolvedor Full Stack</b> · Goiânia, GO · Análise e Desenvolvimento de Sistemas no SENAI
+</p>
 
-Me chamo Arthur Duarte, tenho 15 anos e sou natural de Goiânia. Estudo desenvolvimento Backend desde os 13 anos e, atualmente, curso Análise e Desenvolvimento de Sistemas no SENAI. Este perfil é focado exclusivamente nos meus estudos.
-
-<p align="left">
-    <a href="https://www.youtube.com/@DuartesRlk">
-        <img 
-            alt="youtube subscribers" 
-            title="Inscreva-se no meu canal" 
-            src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UCo-gJ8RnTn5akHqHvO55DVA?color=%23E05D44&label=Inscreva-se&logo=video&logoColor=white&style=for-the-badge&labelColor=CE4630"
-        />
+<p align="center">
+  <a href="https://www.youtube.com/@DuartesRlk"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-@DuartesRlk-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="https://github.com/DuartesCreative"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-DuartesCreative-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+</p>
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+### 🧑‍💻 Sobre mim
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
+- 🎓 Curso **Análise e Desenvolvimento de Sistemas** no SENAI
+- ⚙️ Estudo desenvolvimento **back-end** desde os 13 anos e hoje atuo no **full stack**
+- 🚀 Construo produtos completos: landing pages, APIs, painéis administrativos e sistemas de gestão
+- 📚 Este perfil reúne meus estudos e projetos
 
-<br/>
-<br/>
+---
+
+### 🛠️ Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,python,fastapi,php,mysql,git,github,vercel" alt="Stack" />
+</p>
+
+---
+
+### 🚀 Projetos em destaque
+
+| Projeto | Descrição | Stack | Links |
+|---|---|---|---|
+| **[FinGuard](https://github.com/DuartesCreative/finguard)** | Plataforma de gestão financeira pessoal: transações, metas e investimentos | React · FastAPI · Three.js | [🌐 Demo](https://finguard-dun.vercel.app) · [⚙️ Código](https://github.com/DuartesCreative/FinGuardAPI) |
+| **[Rise Wise](https://github.com/DuartesCreative/Metalurgica)** | Sistema de gestão para metalúrgica, com painel admin e controle da mesa de corte | HTML · CSS · JavaScript | [🌐 Demo](https://metalurgica-one.vercel.app) |
+| **[GSDA v3](https://github.com/DuartesCreative/GSDA-v3)** | Sistema de cadastro e consulta de veículos com login, CRUD e dashboard | PHP · MySQL · Tailwind | — |
+| **[SCRUM](https://github.com/DuartesCreative/SCUM)** | Página interativa explicando o framework Scrum | HTML · CSS · JavaScript | [🌐 Demo](https://scum-ochre.vercel.app) |
+
+---
 
 ### 📊 Estatísticas
 
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=DuartesCreative&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=DuartesCreative&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-
+<p align="left">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DuartesCreative&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&locale=pt-br&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DuartesCreative&theme=tokyonight&layout=compact&langs_count=8&locale=pt-br&hide_border=true" alt="Linguagens mais usadas" />
 </p>
