@@ -6,6 +6,8 @@
 
 <p align="center">
   <a href="https://www.youtube.com/@DuartesRlk"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-@DuartesRlk-FF0000?style=for-the-badge&logo=youtube&logoColor=white"></a>
+  <a href="https://www.instagram.com/rthvoid"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-@rthvoid-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <img alt="Discord: peacyn" title="Discord: peacyn" src="https://img.shields.io/badge/Discord-peacyn-5865F2?style=for-the-badge&logo=discord&logoColor=white">
   <a href="https://github.com/DuartesCreative"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-DuartesCreative-181717?style=for-the-badge&logo=github&logoColor=white"></a>
 </p>
 
