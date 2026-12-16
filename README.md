@@ -15,7 +15,7 @@
 
 - 🎓 Curso **Análise e Desenvolvimento de Sistemas** no SENAI
 - ⚙️ Estudo desenvolvimento **back-end** desde os 13 anos e hoje atuo no **full stack**
-- 🛡️ Faço **pentest** (segurança ofensiva) na **SOLYD**
+- 🛡️ Faço **pentest** na **SOLYD**
 - 🚀 Construo produtos completos: landing pages, APIs, painéis administrativos e sistemas de gestão
 - 📚 Este perfil reúne meus estudos e projetos
 
@@ -27,7 +27,7 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind,vite,python,fastapi,php,mysql,git,github,vercel" alt="Stack" />
 </p>
 
-### 🛡️ Segurança ofensiva
+### 🛡️ Pentest
 
 <p>
   <img alt="Kali Linux" src="https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white">
